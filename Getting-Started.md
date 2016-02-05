@@ -19,4 +19,4 @@ This module is designed for secure information sharing between different users a
 
 ##Have Questions?##
 
-If you have questions about the setup process, you can contact the team in [Intelequia Software Solutions](https://www.intelequia.com).
+If you have questions about the setup process, you can contact the team via [Intelequia Software Solutions](https://www.intelequia.com) contact form.
