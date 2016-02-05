@@ -16,3 +16,7 @@ From that moment the module is available for placement through module> add new m
 
 ## Setup
 This module is designed for secure information sharing between different users and groups, that is why we recommend that you add to a page accessible only to registered users.
+
+##Have Questions?##
+
+If you have questions about the setup process, you can contact the team in [Intelequia Software Solutions](https://www.intelequia.com).
