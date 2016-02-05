@@ -14,4 +14,3 @@ Besides clicking on the edit button, you can change the elements of the resource
 - This module is translated into both English and Spanish.
 - You can import and export categories and resources from the Edit Module Menu.
 - The text of resources has a rich text editor that supports images and links.
-- 
