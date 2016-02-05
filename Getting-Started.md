@@ -1,5 +1,18 @@
+## Previous requirements
+- A DNN installation 8
+- A host level account
+- The ZIP file module installer
+
 ## Installation
-Install the module through the extension installer as you would do with any other module. Then place it on a page in your DNN site.
+To install the module through the extension installer follow these steps:
+
+2. Go to Host - Extensions
+
+3. Click Install Extension Wizard 
+
+4. Choose Install package file and select the downloaded installation file
+
+From that moment the module is available for placement through module> add new module.
 
 ## Setup
 Just place the module on a page for registered users or for a specific role.
