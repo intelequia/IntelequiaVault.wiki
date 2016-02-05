@@ -15,4 +15,4 @@ To install the module through the extension installer follow these steps:
 From that moment the module is available for placement through module> add new module.
 
 ## Setup
-Just place the module on a page for registered users or for a specific role.
+This module is designed for secure information sharing between different users and groups, that is why we recommend that you add to a page accessible only to registered users.
