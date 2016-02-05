@@ -6,7 +6,7 @@
 ## Installation
 To install the module through the extension installer follow these steps:
 
-2. Go to Host - Extensions
+2. Go to Host > Extensions
 
 3. Click Install Extension Wizard 
 
