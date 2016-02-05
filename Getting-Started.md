@@ -10,7 +10,7 @@ To install the module through the extension installer follow these steps:
 
 3. Click Install Extension Wizard 
 
-4. Choose Install package file and select the downloaded installation file
+4. Choose Install package file and select the downloaded ZIP installation file
 
 From that moment the module is available for placement through module> add new module.
 
