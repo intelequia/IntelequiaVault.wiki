@@ -6,4 +6,4 @@ Here we try to solve any questions you have, if you do not find your answer feel
 
 [Instalation & Setup](https://github.com/aaronsglz/IntelequiaVault/wiki/Getting-Started)
 
-[Documentation](https://github.com/aaronsglz/IntelequiaVault/wiki/Documentation)
+[Features Documentation](https://github.com/aaronsglz/IntelequiaVault/wiki/Documentation)
