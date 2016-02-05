@@ -1,5 +1,5 @@
 ## Previous requirements
-- A DNN 8 installation
+- A DNN 8 instance
 - A host level account
 - The ZIP file module installer
 
