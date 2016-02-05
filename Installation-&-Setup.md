@@ -1,7 +1,7 @@
 ## Previous requirements
 - A DNN 8 instance
 - A host level account
-- The ZIP file module installer
+- The [ZIP file](https://github.com/intelequia/IntelequiaVault/releases) module installer
 
 ## Installation
 To install the module through the extension installer follow these steps:
