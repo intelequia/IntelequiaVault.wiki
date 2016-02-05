@@ -1,3 +1,4 @@
+![Intelequia Vault](http://i67.tinypic.com/zogs95.jpg)
 ## Categories Management
 Once you already have the module located, it's time to create the structure of resource categories you want to begin with and add the permissions that are applied to them, both at user and role level:
 
