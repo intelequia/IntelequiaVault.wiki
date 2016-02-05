@@ -1,3 +1,4 @@
+![Intelequia Vault](http://i67.tinypic.com/zogs95.jpg)
 ## Previous requirements
 - A DNN 8 instance
 - A host level account
