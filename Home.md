@@ -1,4 +1,4 @@
-- Welcome to the IntelequiaVault Wiki -
+| Welcome to the IntelequiaVault Wiki |
 
 Here we try to solve any questions you have, if you do not find your answer feel free to contact the team [Intelequia Software Solutions](https:www.intelequia.com) for more information.
 
