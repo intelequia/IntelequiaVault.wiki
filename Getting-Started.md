@@ -22,7 +22,6 @@ Once you already have the module located, it's time to create the structure of r
 - Add categories using the top right button Add Category.
 - Edit read and write permissions for these categories by clicking on the edit button (pencil icon).
 - You can grant permissions not only at the role level but at the user level using the lower menu pressing the Add User button (plus icon).
-- 
 
 ##Have Questions?##
 
